@@ -57,7 +57,6 @@ p { color: var(--muted); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 5.25rem; gap: 1rem; }
 .brand { display: inline-flex; align-items: center; gap: .58rem; text-decoration: none; flex: none; font: 750 1.1rem/1.08 var(--font); letter-spacing: -.03em; }
 .brand img { border-radius: 50%; border: 1px solid #efd9df; }
-.brand small { display: block; margin-top: .26rem; color: var(--muted); font: 500 .75rem/1.2 var(--font); letter-spacing: normal; }
 .site-nav { display: flex; align-items: center; gap: clamp(.75rem, 2.05vw, 1.75rem); }
 .site-nav a { font-size: .9rem; font-weight: 650; white-space: nowrap; text-decoration: none; }
 .site-nav a:not(.button) { text-decoration: underline; text-decoration-color: transparent; text-underline-offset: .3em; transition: color .2s ease, background-color .2s ease, text-decoration-color .2s ease; }
